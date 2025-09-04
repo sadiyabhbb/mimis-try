@@ -1,0 +1,15 @@
+{
+  "name": "mimsms-call-bot",
+  "version": "1.0.0",
+  "description": "Render-ready MimSMS call bot with dynamic phone number",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.18.2"
+  },
+  "author": "YourName",
+  "license": "MIT"
+}
