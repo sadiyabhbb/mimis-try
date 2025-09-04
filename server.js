@@ -62,6 +62,5 @@ app.get('/', (req, res) => {
     res.send('MimSMS Call Bot running. Use /send-call?phone=+8801XXXXXXXXX');
 });
 
-// ===== Start server =====
-const PORT = process.env.PORT || 3000;
+// ===== Start server ====
 app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
